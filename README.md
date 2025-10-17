@@ -2,7 +2,7 @@
 
 This repository contains all the code necessary to reproduce the results presented in:
 
-Thakolkaran et al., **Deep learning reveals key predictors of thermal conductivity in covalent organic frameworks**, Digital Discovery (2025).
+Thakolkaran et al., **Deep learning reveals key predictors of thermal conductivity in covalent organic frameworks**, Digital Discovery (2025). [Paper link](https://doi.org/10.1039/D5DD00126A)
 
 
 ---
